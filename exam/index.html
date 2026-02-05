@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+  <h1>Product Management</h1>
+
+
+  <form id="formproduct">
+    <input type="hidden" id="productId" />
+    <input type="text" id="title" placeholder="Product Title" />
+    <input type="number" id="price" placeholder="Price" />
+    <input type="text" id="category" placeholder="Category" />
+    <button class="saveProdut" type="submit">Save</button>
+  </form>
+
+
+  <div class="dow">
+    <input type="text" id="searchInput" placeholder="Search by title" />
+    <select id="categoryFilter">
+      <option value="">All Categories</option>
+    </select>
+
+    <select id="sortPrice">
+      <option value="">Price</option>
+      <option value="low">Low</option>
+      <option value="high">High</option>
+    </select>
+
+  </div>
+  <div class="product-list" id="productList"></div>
+</div>
+
+    <script src="1.js"></script>
+</body>
+</html>
